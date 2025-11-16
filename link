@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PICORAN | صفحه ارتباط</title>
+  <style>
+    body {
+      font-family: "Vazirmatn", Arial, sans-serif;
+      background-color: #062b52; /* آبی برند تیره PICORAN */
+      color: #ffffff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+    .btn {
+      display: block;
+      width: 80%;
+      max-width: 320px;
+      margin: 12px;
+      padding: 14px 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.25s;
+    }
+    .btn-white {
+      background-color: #ffffff;
+      color: #062b52;
+    }
+    .btn-white:hover {
+      background-color: #e8e8e8;
+    }
+    .footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.8rem;
+      color: #aabecd;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>شرکت PICORAN</h1>
+    <a class="btn btn-white" href="https://picoran.com" target="_blank">🌐 وب‌سایت رسمی</a>
+    <a class="btn btn-white" href="https://wa.me/989124470446" target="_blank">💬 ارتباط واتساپ</a>
+    <a class="btn btn-white" href="https://instagram.com/picoran.ir" target="_blank">📸 صفحه اینستاگرام</a>
+  </div>
+  <div class="footer">© 2025 PICORAN • تمام حقوق محفوظ است.</div>
+</body>
+</html>
